@@ -1,0 +1,6 @@
+@use 'variables' as v;
+
+button:hover{
+    background-color: white;
+    color: v.$primary-color;
+}
